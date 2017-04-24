@@ -1,0 +1,1 @@
+System requirements for the project are defined in this section.
