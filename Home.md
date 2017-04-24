@@ -1,0 +1,1 @@
+This project will create simulations of buy and sell of the players in the market. Along with that, changes on stock prices will be kept on time, and technical analysis charts will allow players to make instant trading decisions on stocks. For more information navigate to wiki pages.
