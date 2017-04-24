@@ -1,0 +1,1 @@
+In this section, there will be detailed use case scenarios that the user can perform within the stock exchange game.
