@@ -1,0 +1,1 @@
+In this section, the design decisions and UMl diagrams in the stock exchange game are shared in detail.
