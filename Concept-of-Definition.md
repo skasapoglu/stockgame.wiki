@@ -8,6 +8,7 @@ Operations
 1. There will only be limited number of brokers in the market so not all players can reach them at the same time, brokers will not respond at busy time.
 1. Sell orders will be put by customers.
 1. Buy orders will be put by customers.
+1. Volume of the transactions per each time frame will be logged and can be monitored through out the graphs.
 1. Take profit and stop loss orders will be put by the customers.
 1. Stocks will have some leverage constants to take more risk with less amount of investment.
 1. Investments will automatically be margin called in case of a big loss of the investment compared to total account balance.
@@ -28,6 +29,6 @@ Utilities
 1. Operations and decisions will be defined with the help of randomization.
 1. Game will implement the calender as in real time and weekends stock market will not be openned.
 1. Fundamental events will be randomized according to expectations and pop at the time of the event.
-
+1. Every transaction will be historically logged and logging mechanism will be implemented to through out the game.
 
 Future Implementations
