@@ -14,14 +14,20 @@ Operations
 1. For each time frame (1min-5min-15min-1hr-4hr-1day) there will be drawn a line chart for each stock price.
 1. For each time frame (1min-5min-15min-1hr-4hr-1day) there will be drawn a candlestick chart for each stock price.
 1. For each stock, there will be some related fundamental events to affect directly the sentiments for the stock.
+1. For the stock market events will be created to create future expectatations fundamentally on stock prices.
 1. Technical diagrams will be drawn for each stock and be calculated for every time frame in the game.
 1. Technical diagram types will be expandable, and sentiments for the stock will be directly affected by technical analysis.
-1. Players will watch any number of stocks in the market and they can set them as hot list.
+1. Players will watch any number of stocks in the market and they can set them as hotlist.
+1. Each player in stock market will have different type of trade strategies and this will affect on the sentiment perception on the stock.
+1. Each player will decide its sentiment according to the fundamental and technical approach for the stock market.
+
 
 Utilities
-1. Game time will be some scale of the real time and can be changeable at the beginnig of the simulation.
+1. Game time will be some scale of the real time and can be changed at the beginnig of the simulation.
 1. Player buy-sell operations will be held and calculated asynchronously.
 1. Operations and decisions will be defined with the help of randomization.
-1. 
+1. Game will implement the calender as in real time and weekends stock market will not be openned.
+1. Fundamental events will be randomized according to expectations and pop at the time of the event.
+
 
 Future Implementations
