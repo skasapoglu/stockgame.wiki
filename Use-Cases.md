@@ -18,6 +18,8 @@ In this section, there will be detailed use case scenarios that the user can per
 
 ## Initialize Game Time
 
+## Call Broker
+
 ## Put Order
 
 ## Cancel Order
@@ -26,13 +28,23 @@ In this section, there will be detailed use case scenarios that the user can per
 
 ## Do Transaction
 
-## Decide Sentiment
+## Set Stock Price
+
+## Set Market Index
 
 ## Draw Line Chart
 
 ## Draw CandleStick Chart
 
-## Add to HotList
+## Draw Technical Charts
+
+## Schedule Fundamental Events
+
+## Realize Fundamental Events
+
+## Decide Sentiment
+
+## Watch Stocks
 
 ## Call Margin
 
@@ -40,4 +52,3 @@ In this section, there will be detailed use case scenarios that the user can per
 
 ## Exchange Stock
 
-## Call Broker
