@@ -1,14 +1,17 @@
 In this section, there will be detailed use case scenarios that the user can perform within the stock exchange game.
 
 # Initialize Game
-     * Logs will be started for the game
-     * Historical data will be reset
-     * Initialize players
-     * Initialize stocks
-     * Initialize market
-     * Drive initial player sentiments
-     * Calculate initial technical graphs 
+1. Initialize logs
+1. Initialize historical data
+1. Initialize players
+1. Initialize stocks
+1. Initialize market
+1. Drive initial player sentiments
+1. Calculate initial technical graphs
 
+# 
+# Initialize Logs
+   
 # Put Order
      * Player calls Broker
      * If all Brokers busy Player waits some time
@@ -26,6 +29,22 @@ In this section, there will be detailed use case scenarios that the user can per
 
 # Do Transaction
 
-# 
+# Decide Sentiment
+
+# Draw Line Chart
+
+# Draw CandleStick Chart
+
+# Add to HotList
+
+# Call Margin
+
+# Invest Stock
+
+# Exchange Stock
+
+# Call Broker
+
+
 
 
