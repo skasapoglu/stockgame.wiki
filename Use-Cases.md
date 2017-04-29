@@ -52,21 +52,28 @@ Line charts of stock markets will indicate the latest transaction price of the s
 Candle stick charts will demonstrate the high-low-close and the opennig of the stock price as it fluctuates, and it will have different candle sticks according to time frame it will be drawn.
 
 ## Draw Technical Charts
-
+There will be different number of technicals inside the game and as the prices of the stock fluctuates technical diagrams will be calculated accordingly.
 
 ## Schedule Fundamental Events
+At the beginning of each week, an active stream of news will be created that can directly or indirectly affect stocks during the week.
 
 ## Realize Fundamental Events
+The fundamental news, scheduled at the beginning of the week, will be published with the results as time goes on.
 
 ## Decide Sentiment
+Buying orders will be generated according to the sentiment variables that the users follow. Some users may be able to generate market orientation expectations based on fundamental analytics, rather than technical analysis.
 
 ## Watch Stocks
+Stock prices will be observeable and some users may position positions on the stock according to the change in prices.
 
 ## Call Margin
+In case investors can not afford their effective budgets in exchange for price changes, the system will be able to automatically close investments.
 
 ## Invest Stock
+Investors will be able to invest on their budgets and convert money into stocks.
 
 ## Loan Stock
+The borrowers will be able to obtain additional budget by borrowing shares with their active budgets in their hands.
 
 ## Exchange Stock
-
+Investors may distort their holdings in their hands and / or the interests they owe.
