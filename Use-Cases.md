@@ -2,7 +2,7 @@ In this section, there will be detailed use case scenarios that the user can per
 
 ## Configure Game
 
-## Initialize Historical data
+## Initialize Historical Data
 
 ## Initialize Logs
 
@@ -49,6 +49,8 @@ In this section, there will be detailed use case scenarios that the user can per
 ## Call Margin
 
 ## Invest Stock
+
+## Loan Stock
 
 ## Exchange Stock
 
