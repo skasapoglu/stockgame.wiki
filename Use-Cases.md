@@ -19,7 +19,7 @@ Stock average of the market index calculation will be set and historical data fo
 With the player initialization and historical data of the stocks, players will have initial sentiments for the stock prices in the market.
 
 ## Initialize Technicals
-With the historical stock price changes, stock has different historical technicals in the beginning of the 
+With the historical stock price changes, stock has different historical technicals in the beginning of the game.
 
 ## Initialize Game Time
 The time concept in the game will be a scale of real time and this time will be configurable to accelarate and slow the game time.
